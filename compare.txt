@@ -1,0 +1,1 @@
+madarak.sort(Comparator.comparingInt(Madar::getMagas));
